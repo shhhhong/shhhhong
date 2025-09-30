@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Zhihao  
 
 This GitHub is my **learning playground and code collection**:  
-- 🎮 **C++ mini-games** (just for fun & practice)  
+- 🎮 **C++ data process** (Big data)  
 - 🐍 **Python data processing & visualization**  
 - ⚛️ **Particle simulations** (Geant4, ROOT)  
 - 🤖 **AI/ML demos with PyTorch**  
