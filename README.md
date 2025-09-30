@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Zhihao  
 
-<!--
-**shhhhong/shhhhong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This GitHub is my **learning playground and code collection**:  
+- 🎮 **C++ mini-games** (just for fun & practice)  
+- 🐍 **Python data processing & visualization**  
+- ⚛️ **Particle simulations** (Geant4, ROOT)  
+- 🤖 **AI/ML demos with PyTorch**  
+- 🏆 **Kaggle competitions** (applied ML challenges)  
 
-Here are some ideas to get you started:
+---
+I hope these notes and code examples can also **help you** if you're starting out in similar fields. 🚀  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+⭐️ *“Code is the best note — from games to physics to AI.”*  
